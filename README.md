@@ -1,17 +1,92 @@
-## Cosme Sousa
+<div align="center">
 
+# Olá, eu sou o Cosme Sousa 👋
+
+### Desenvolvedor Back-end · Pesquisador de Segurança · Open Source
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=.NET+%7C+C%23+%7C+Node.js+%7C+NestJS+%7C+Python;APIs%2C+microsservi%C3%A7os+e+bancos+de+dados;Bug+bounty+e+seguran%C3%A7a+de+aplica%C3%A7%C3%B5es;Automa%C3%A7%C3%A3o+com+IA+e+agentes" alt="Typing SVG" /></a>
+
+<a href="https://www.linkedin.com/in/cosmess" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:cosmesousa17@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<img src="https://komarev.com/ghpvc/?username=Cosmess&style=for-the-badge&color=2F81F7&label=VISITAS" alt="Visitas ao perfil" />
+
+</div>
+
+---
+
+## 🧑‍💻 Sobre mim
+
+Sou desenvolvedor back-end e trabalho em **startups B2B**, construindo sistemas que outras empresas usam no dia a dia: APIs, integrações, backoffices e serviços que precisam ser confiáveis, seguros e escaláveis.
+
+- 🏢 Experiência em **startups que atendem empresas (B2B)**, com contato próximo com o mundo de **fintechs, regulação e risco**
+- 🔐 Por conta própria, faço **pesquisa de segurança**: participo de programas de **bug bounty** e testo/endureço a infraestrutura e as aplicações que hospedo
+- 📦 Mantenho **bibliotecas open source** em **.NET**, **Node.js** e **Python**
+- 🤖 Crio **sistemas de agentes e multiagentes de IA** (Microsoft Agent Framework, Python , MCP, Claude Code) para automatizar code review, diagnóstico de CI, QA, recon e relatórios
+- ⚙️ Construo **sistemas multiagentes para automação de operações** nas empresas em que trabalho, atendendo times de **operações, produto, financeiro, RH e atendimento ao cliente**, além de criar **chats inteligentes** integrados aos sistemas internos
+- 🛡️ Atuo com **AppSec**, **AI Security** e **DevSecOps**: segurança no ciclo de desenvolvimento, pipelines com security gates e avaliação de riscos em aplicações com IA
+- 🗄️ Tenho bastante bagagem com **bancos de dados**, modelagem e performance de queries
+
+---
+
+## 🚀 Em que estou trabalhando
+
+| Projeto | Descrição |
+|---|---|
+| 🪪 **KYC / KYB** | Sistema de verificação de pessoas e empresas (consulta de CNPJ, validação cadastral, análise de risco) |
+| 🧪 **QA com multiagentes** | Agentes de IA que testam o backoffice automaticamente, integrados ao **GitHub Actions** e ao **Jira** |
+| 🛡️ **Automação de bug bounty** | Pipeline de recon, testes e relatórios usando skills no **Claude Code** e CLIs locais |
+| ⚒️ **[SecForge Pipelines](https://github.com/Cosmess/secforge-pipelines)** | Framework open source de **DevSecOps** (Python, Apache-2.0): pipelines de segurança reutilizáveis no **GitHub Actions** com SAST, SCA, secrets, IaC e container (Semgrep, Trivy, Gitleaks), relatório normalizado, SBOM/SARIF e **Security Gate** determinístico e fail-closed para pull requests |
+| 🔍 **[Code Review Crew](https://github.com/Cosmess/code-review-crew)** | Code reviewer **multiagente** para pull requests (.NET 10 + Microsoft Agent Framework): agentes de segurança, **OWASP Top 10**, performance e estilo revisam o diff em paralelo e comentam na linha exata, com saída **SARIF**, contexto via MCP e suporte a OpenAI, Claude e Ollama |
+| 🚨 **[CI Failure Crew](https://github.com/Cosmess/ci-failure-crew)** | Quando o CI falha num PR, uma equipe de **agentes de IA** (.NET 10 + Microsoft Agent Framework) lê os logs e o diff, aponta a linha que quebrou o build, detecta testes flaky e sugere a correção em **um clique** no próprio PR |
+| 📄 **[Ajeita CSV](https://github.com/Cosmess/ajeita-csv)** | Extensão para **Google Chrome** (React + TypeScript, publicada na Chrome Web Store) que abre, corrige, formata e cria CSVs: acentos quebrados, CPF/CNPJ sem zero, delimitadores, conversões e exportação para Excel, tudo processado localmente no navegador |
+
+---
+
+## 🛠️ Tecnologias
+
+**Linguagens e frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,python,nodejs,nestjs,ts,js&perline=9" />
+</p>
+
+**Bancos de dados e mensageria**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq,kafka&perline=7" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" />
+</p>
+
+**Cloud, DevOps e ferramentas**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,azure,aws,vercel,supabase&perline=9" />
+  <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" height="48" />
+</p>
+
+**Segurança e automação**
+
+<p>
+  <img src="https://img.shields.io/badge/Bug%20Bounty-black?style=for-the-badge&logo=hackerone&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+</p>
+
+---
+
+## 💡 Áreas de interesse
+
+`Arquitetura de software` · `Microsserviços` · `AppSec` · `AI Security` · `DevSecOps` · `Sistemas multiagentes` · `Fintechs & meios de pagamento` · `KYC/KYB e compliance` · `Performance de banco de dados`
+
+---
 
 <div align="center">
- 
-</div>
-<div style="display: inline_block"><br>
-</div>
- 
-  ##
- 
-<div id='teste' align="center" onload='center'> 
-  <a href="https://instagram.com/cosmes.s" target="alert(1)"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="alert(1)"></a>
-  <a href = "mailto:cosmesousa17@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/cosmess" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://medium.com/@cosmesousa17" target="_blank"><img src="https://img.shields.io/badge/-medium-708090?style=for-the-badge&logo=medium&logoColor=white" target="_blank"></a>
+
+### 🤝 Vamos conversar?
+
+Aberto a trocar ideias sobre **back-end, segurança, open source e automação com IA**.
+Me chama no [LinkedIn](https://www.linkedin.com/in/cosmess) ou por [e-mail](mailto:cosmesousa17@gmail.com).
+
 </div>
