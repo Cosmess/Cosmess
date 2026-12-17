@@ -35,13 +35,28 @@ I'm a back-end developer working at **B2B startups**, building systems that othe
 
 | Project | Description |
 |---|---|
-| 🪪 **KYC / KYB** | Identity verification system for individuals and companies (CNPJ lookup, registration validation, risk analysis) |
-| 🧪 **Multi-agent QA** | AI agents that automatically test the back-office, integrated with **GitHub Actions** and **Jira** |
 | 🛡️ **Bug bounty automation** | Recon, testing and reporting pipeline using **Claude Code** skills and local CLIs |
 | ⚒️ **[SecForge Pipelines](https://github.com/Cosmess/secforge-pipelines)** | Open source **DevSecOps** framework (Python, Apache-2.0): reusable security pipelines on **GitHub Actions** with SAST, SCA, secrets, IaC and container scanning (Semgrep, Trivy, Gitleaks), normalized reporting, SBOM/SARIF and a deterministic, fail-closed **Security Gate** for pull requests |
 | 🔍 **[Code Review Crew](https://github.com/Cosmess/code-review-crew)** | **Multi-agent** code reviewer for pull requests (.NET 10 + Microsoft Agent Framework): security, **OWASP Top 10**, performance and style agents review the diff in parallel and comment on the exact line, with **SARIF** output, MCP context and support for OpenAI, Claude and Ollama |
 | 🚨 **[CI Failure Crew](https://github.com/Cosmess/ci-failure-crew)** | When CI fails on a PR, a team of **AI agents** (.NET 10 + Microsoft Agent Framework) reads the logs and the diff, pinpoints the line that broke the build, detects flaky tests and suggests a **one-click** fix right in the PR |
 | 📄 **[Ajeita CSV](https://github.com/Cosmess/ajeita-csv)** | **Google Chrome** extension (React + TypeScript, published on the Chrome Web Store) that opens, fixes, formats and creates CSVs: broken accents, CPF/CNPJ missing leading zeros, delimiters, conversions and Excel export, all processed locally in the browser |
+
+---
+
+## 🌍 Open source contributions
+
+I like giving back to the projects I use and study. When I find a bug while reading or testing a project's code, I open an issue or send the fix. These are the contributions I've made to the community so far:
+
+| Project | Contribution | Link | Status |
+|---|---|---|---|
+| [Trivy](https://github.com/aquasecurity/trivy) (Aqua Security) | CloudFormation: keep `Fn::Split` unresolved when its inputs are not strings | [PR #11924](https://github.com/aquasecurity/trivy/pull/11924) | ✅ Merged |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: stop markup on unknown structure block tokens (a malformed DTB hung the analysis) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Merged |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: keep the property length separate from its padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Merged |
+| [Ro-dou](https://github.com/gestaogovbr/Ro-dou) (Brazilian federal government) | Send Discord embeds in batches of 10 | [PR #394](https://github.com/gestaogovbr/Ro-dou/pull/394) | ✅ Merged |
+| [Auth0 PHP SDK](https://github.com/auth0/auth0-PHP) | Reject token segments that are not JSON objects | [PR #918](https://github.com/auth0/auth0-PHP/pull/918) | 🔄 In review |
+| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | REST API: use the index as offset when paging job metric history | [PR #1514](https://github.com/usnistgov/dioptra/pull/1514) | 🔄 In review |
+| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | REST API: unescape all search escape sequences in one pass | [Issue #1515](https://github.com/usnistgov/dioptra/issues/1515) · [PR #1516](https://github.com/usnistgov/dioptra/pull/1516) | 🔄 In review |
+| [3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA/JPL) | Metadata accessors drop properties named `__proto__` | [Issue #1834](https://github.com/NASA-AMMOS/3DTilesRendererJS/issues/1834) | 🔄 Open |
 
 ---
 

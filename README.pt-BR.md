@@ -35,13 +35,28 @@ Sou desenvolvedor back-end e trabalho em **startups B2B**, construindo sistemas 
 
 | Projeto | Descrição |
 |---|---|
-| 🪪 **KYC / KYB** | Sistema de verificação de pessoas e empresas (consulta de CNPJ, validação cadastral, análise de risco) |
-| 🧪 **QA com multiagentes** | Agentes de IA que testam o backoffice automaticamente, integrados ao **GitHub Actions** e ao **Jira** |
 | 🛡️ **Automação de bug bounty** | Pipeline de recon, testes e relatórios usando skills no **Claude Code** e CLIs locais |
 | ⚒️ **[SecForge Pipelines](https://github.com/Cosmess/secforge-pipelines)** | Framework open source de **DevSecOps** (Python, Apache-2.0): pipelines de segurança reutilizáveis no **GitHub Actions** com SAST, SCA, secrets, IaC e container (Semgrep, Trivy, Gitleaks), relatório normalizado, SBOM/SARIF e **Security Gate** determinístico e fail-closed para pull requests |
 | 🔍 **[Code Review Crew](https://github.com/Cosmess/code-review-crew)** | Code reviewer **multiagente** para pull requests (.NET 10 + Microsoft Agent Framework): agentes de segurança, **OWASP Top 10**, performance e estilo revisam o diff em paralelo e comentam na linha exata, com saída **SARIF**, contexto via MCP e suporte a OpenAI, Claude e Ollama |
 | 🚨 **[CI Failure Crew](https://github.com/Cosmess/ci-failure-crew)** | Quando o CI falha num PR, uma equipe de **agentes de IA** (.NET 10 + Microsoft Agent Framework) lê os logs e o diff, aponta a linha que quebrou o build, detecta testes flaky e sugere a correção em **um clique** no próprio PR |
 | 📄 **[Ajeita CSV](https://github.com/Cosmess/ajeita-csv)** | Extensão para **Google Chrome** (React + TypeScript, publicada na Chrome Web Store) que abre, corrige, formata e cria CSVs: acentos quebrados, CPF/CNPJ sem zero, delimitadores, conversões e exportação para Excel, tudo processado localmente no navegador |
+
+---
+
+## 🌍 Contribuições open source
+
+Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo ou testando o código de um projeto, abro uma issue ou envio a correção. Estas são as contribuições que já fiz para a comunidade:
+
+| Projeto | Contribuição | Link | Status |
+|---|---|---|---|
+| [Trivy](https://github.com/aquasecurity/trivy) (Aqua Security) | CloudFormation: `Fn::Split` deixa de ser resolvido quando as entradas não são strings | [PR #11924](https://github.com/aquasecurity/trivy/pull/11924) | ✅ Mergeado |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: para a marcação em token de bloco desconhecido (DTB malformado travava a análise) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Mergeado |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: separa o tamanho real da propriedade do padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Mergeado |
+| [Ro-dou](https://github.com/gestaogovbr/Ro-dou) (Governo Federal) | Envio dos embeds do Discord em lotes de 10 | [PR #394](https://github.com/gestaogovbr/Ro-dou/pull/394) | ✅ Mergeado |
+| [Auth0 PHP SDK](https://github.com/auth0/auth0-PHP) | Rejeita segmentos do token que não são objeto JSON | [PR #918](https://github.com/auth0/auth0-PHP/pull/918) | 🔄 Em revisão |
+| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | API REST: usa o índice como offset na paginação do histórico de métricas | [PR #1514](https://github.com/usnistgov/dioptra/pull/1514) | 🔄 Em revisão |
+| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | API REST: desfaz todos os escapes da busca em uma passada | [Issue #1515](https://github.com/usnistgov/dioptra/issues/1515) · [PR #1516](https://github.com/usnistgov/dioptra/pull/1516) | 🔄 Em revisão |
+| [3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA/JPL) | Acessores de metadados descartam propriedades chamadas `__proto__` | [Issue #1834](https://github.com/NASA-AMMOS/3DTilesRendererJS/issues/1834) | 🔄 Aberta |
 
 ---
 
