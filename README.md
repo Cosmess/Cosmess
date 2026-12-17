@@ -45,7 +45,7 @@ I'm a back-end developer working at **B2B startups**, building systems that othe
 
 ## 🌍 Open source contributions
 
-I like giving back to the projects I use and study. When I find a bug while reading or testing a project's code, I open an issue or send the fix. These are the contributions I've made to the community so far:
+I like giving back to the projects I use and study. When I find a bug while reading or testing a project's code, I open an issue or send the fix. These are my contributions that have already been merged:
 
 | Project | Contribution | Link | Status |
 |---|---|---|---|
@@ -53,10 +53,6 @@ I like giving back to the projects I use and study. When I find a bug while read
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: stop markup on unknown structure block tokens (a malformed DTB hung the analysis) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Merged |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: keep the property length separate from its padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Merged |
 | [Ro-dou](https://github.com/gestaogovbr/Ro-dou) (Brazilian federal government) | Send Discord embeds in batches of 10 | [PR #394](https://github.com/gestaogovbr/Ro-dou/pull/394) | ✅ Merged |
-| [Auth0 PHP SDK](https://github.com/auth0/auth0-PHP) | Reject token segments that are not JSON objects | [PR #918](https://github.com/auth0/auth0-PHP/pull/918) | 🔄 In review |
-| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | REST API: use the index as offset when paging job metric history | [PR #1514](https://github.com/usnistgov/dioptra/pull/1514) | 🔄 In review |
-| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | REST API: unescape all search escape sequences in one pass | [Issue #1515](https://github.com/usnistgov/dioptra/issues/1515) · [PR #1516](https://github.com/usnistgov/dioptra/pull/1516) | 🔄 In review |
-| [3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA/JPL) | Metadata accessors drop properties named `__proto__` | [Issue #1834](https://github.com/NASA-AMMOS/3DTilesRendererJS/issues/1834) | 🔄 Open |
 
 ---
 

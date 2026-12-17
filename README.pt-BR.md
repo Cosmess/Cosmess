@@ -45,7 +45,7 @@ Sou desenvolvedor back-end e trabalho em **startups B2B**, construindo sistemas 
 
 ## 🌍 Contribuições open source
 
-Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo ou testando o código de um projeto, abro uma issue ou envio a correção. Estas são as contribuições que já fiz para a comunidade:
+Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo ou testando o código de um projeto, abro uma issue ou envio a correção. Estas são as minhas contribuições que já foram aceitas e mergeadas:
 
 | Projeto | Contribuição | Link | Status |
 |---|---|---|---|
@@ -53,10 +53,6 @@ Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo o
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: para a marcação em token de bloco desconhecido (DTB malformado travava a análise) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Mergeado |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: separa o tamanho real da propriedade do padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Mergeado |
 | [Ro-dou](https://github.com/gestaogovbr/Ro-dou) (Governo Federal) | Envio dos embeds do Discord em lotes de 10 | [PR #394](https://github.com/gestaogovbr/Ro-dou/pull/394) | ✅ Mergeado |
-| [Auth0 PHP SDK](https://github.com/auth0/auth0-PHP) | Rejeita segmentos do token que não são objeto JSON | [PR #918](https://github.com/auth0/auth0-PHP/pull/918) | 🔄 Em revisão |
-| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | API REST: usa o índice como offset na paginação do histórico de métricas | [PR #1514](https://github.com/usnistgov/dioptra/pull/1514) | 🔄 Em revisão |
-| [Dioptra](https://github.com/usnistgov/dioptra) (NIST) | API REST: desfaz todos os escapes da busca em uma passada | [Issue #1515](https://github.com/usnistgov/dioptra/issues/1515) · [PR #1516](https://github.com/usnistgov/dioptra/pull/1516) | 🔄 Em revisão |
-| [3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA/JPL) | Acessores de metadados descartam propriedades chamadas `__proto__` | [Issue #1834](https://github.com/NASA-AMMOS/3DTilesRendererJS/issues/1834) | 🔄 Aberta |
 
 ---
 
