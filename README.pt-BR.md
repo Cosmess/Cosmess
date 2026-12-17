@@ -49,6 +49,7 @@ Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo o
 
 | Projeto | Contribuição | Link | Status |
 |---|---|---|---|
+| [Pkl](https://github.com/apple/pkl) (Apple) | Parser de netrc: linhas de comentário dentro de um `macdef` deixam de encerrar o macro (o resto do macro era lido como credencial) | [PR #2069](https://github.com/apple/pkl/pull/2069) | ✅ Mergeado |
 | [Trivy](https://github.com/aquasecurity/trivy) (Aqua Security) | CloudFormation: `Fn::Split` deixa de ser resolvido quando as entradas não são strings | [PR #11924](https://github.com/aquasecurity/trivy/pull/11924) | ✅ Mergeado |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: para a marcação em token de bloco desconhecido (DTB malformado travava a análise) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Mergeado |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: separa o tamanho real da propriedade do padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Mergeado |
