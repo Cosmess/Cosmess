@@ -49,6 +49,8 @@ Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo o
 
 | Projeto | Contribuição | Link | Status |
 |---|---|---|---|
+| [Container](https://github.com/apple/container) (Apple) | Diretiva `--mount` com só `=` passa a retornar erro em vez de derrubar a CLI | [PR #2658](https://github.com/apple/container/pull/2658) | ✅ Mergeado |
+| [Container](https://github.com/apple/container) (Apple) | Valores de export do `--output` que contêm `=` deixam de ser descartados | [PR #2659](https://github.com/apple/container/pull/2659) | ✅ Mergeado |
 | [Pkl](https://github.com/apple/pkl) (Apple) | Parser de netrc: linhas de comentário dentro de um `macdef` deixam de encerrar o macro (o resto do macro era lido como credencial); lançado no [Pkl 0.33.2](https://pkl-lang.org/main/current/release-notes/changelog.html#release-0.33.2) | [PR #2069](https://github.com/apple/pkl/pull/2069) | ✅ Mergeado |
 | [Trivy](https://github.com/aquasecurity/trivy) (Aqua Security) | CloudFormation: `Fn::Split` deixa de ser resolvido quando as entradas não são strings | [PR #11924](https://github.com/aquasecurity/trivy/pull/11924) | ✅ Mergeado |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: para a marcação em token de bloco desconhecido (DTB malformado travava a análise) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Mergeado |

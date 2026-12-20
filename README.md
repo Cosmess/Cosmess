@@ -49,6 +49,8 @@ I like giving back to the projects I use and study. When I find a bug while read
 
 | Project | Contribution | Link | Status |
 |---|---|---|---|
+| [Container](https://github.com/apple/container) (Apple) | Reject a `--mount` directive that is only `=` with an error instead of crashing the CLI | [PR #2658](https://github.com/apple/container/pull/2658) | ✅ Merged |
+| [Container](https://github.com/apple/container) (Apple) | Keep `--output` export values that contain `=` instead of dropping them | [PR #2659](https://github.com/apple/container/pull/2659) | ✅ Merged |
 | [Pkl](https://github.com/apple/pkl) (Apple) | Netrc parser: keep comment lines inside a `macdef` from ending the macro (the rest of the macro was read as credentials); shipped in [Pkl 0.33.2](https://pkl-lang.org/main/current/release-notes/changelog.html#release-0.33.2) | [PR #2069](https://github.com/apple/pkl/pull/2069) | ✅ Merged |
 | [Trivy](https://github.com/aquasecurity/trivy) (Aqua Security) | CloudFormation: keep `Fn::Split` unresolved when its inputs are not strings | [PR #11924](https://github.com/aquasecurity/trivy/pull/11924) | ✅ Merged |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: stop markup on unknown structure block tokens (a malformed DTB hung the analysis) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Merged |
