@@ -59,6 +59,16 @@ Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo o
 
 ---
 
+## 🔐 Avisos de segurança
+
+Vulnerabilidades que encontrei e reportei de forma privada, publicadas pelos mantenedores depois da correção:
+
+| Projeto | Aviso | Classe | Severidade |
+|---|---|---|---|
+| [AVideo](https://github.com/WWBN/AVideo) (WWBN) | [GHSA-8m42-xf4j-88h4](https://github.com/WWBN/AVideo/security/advisories/GHSA-8m42-xf4j-88h4): correção incompleta de SSRF, primeira requisição sem o DNS fixado e checagem só de endereço IPv4 | SSRF (CWE-918) | Média |
+
+---
+
 ## 🛠️ Tecnologias
 
 **Linguagens e frameworks**
