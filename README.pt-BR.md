@@ -11,6 +11,7 @@
 
 <a href="https://www.linkedin.com/in/cosmess" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:cosmesousa17@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://github.com/sponsors/Cosmess" target="_blank"><img src="https://img.shields.io/badge/-Sponsor-%23EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
 <img src="https://komarev.com/ghpvc/?username=Cosmess&style=for-the-badge&color=2F81F7&label=VISITAS" alt="Visitas ao perfil" />
 
 </div>
