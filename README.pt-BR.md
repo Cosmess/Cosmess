@@ -70,6 +70,12 @@ Vulnerabilidades que encontrei e reportei de forma privada, publicadas pelos man
 |---|---|---|---|
 | [AVideo](https://github.com/WWBN/AVideo) (WWBN) | [GHSA-8m42-xf4j-88h4](https://github.com/WWBN/AVideo/security/advisories/GHSA-8m42-xf4j-88h4): correção incompleta de SSRF, primeira requisição sem o DNS fixado e checagem só de endereço IPv4 | SSRF (CWE-918) | Média |
 
+Também reportadas de forma privada e corrigidas, com crédito do mantenedor:
+
+| Projeto | Correção | Severidade |
+|---|---|---|
+| [An Otter Wiki](https://github.com/redimp/otterwiki) | [Commit 569b502](https://github.com/redimp/otterwiki/commit/569b502bbff52452003da2b56d8de957c8c7cbcc), que entra na próxima versão | Média |
+
 ---
 
 ## 🛠️ Tecnologias

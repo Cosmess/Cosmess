@@ -70,6 +70,12 @@ Vulnerabilities I found and reported privately, published by the maintainers aft
 |---|---|---|---|
 | [AVideo](https://github.com/WWBN/AVideo) (WWBN) | [GHSA-8m42-xf4j-88h4](https://github.com/WWBN/AVideo/security/advisories/GHSA-8m42-xf4j-88h4): incomplete SSRF fix, first request made without the DNS pin and an IPv4-only address check | SSRF (CWE-918) | Medium |
 
+Also reported privately and fixed, with credit from the maintainer:
+
+| Project | Fix | Severity |
+|---|---|---|
+| [An Otter Wiki](https://github.com/redimp/otterwiki) | [Commit 569b502](https://github.com/redimp/otterwiki/commit/569b502bbff52452003da2b56d8de957c8c7cbcc), to be included in the next release | Medium |
+
 ---
 
 ## 🛠️ Tech stack
