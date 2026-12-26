@@ -58,6 +58,7 @@ Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo o
 | [Trivy](https://github.com/aquasecurity/trivy) (Aqua Security) | CloudFormation: `Fn::Split` deixa de ser resolvido quando as entradas não são strings | [PR #11924](https://github.com/aquasecurity/trivy/pull/11924) | ✅ Mergeado |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtHeader: para a marcação em token de bloco desconhecido (DTB malformado travava a análise) | [PR #10523](https://github.com/NationalSecurityAgency/ghidra/pull/10523) | ✅ Mergeado |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: separa o tamanho real da propriedade do padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Mergeado |
+| [Postgres.js](https://github.com/porsager/postgres) | Mensagem `RowDescription` com nome de coluna sem terminador passa a falhar com `PROTOCOL_ERROR` em vez de travar o processo em 100% de CPU | [PR #1416](https://github.com/porsager/postgres/pull/1416) | ✅ Mergeado |
 | [Ro-dou](https://github.com/gestaogovbr/Ro-dou) (Governo Federal) | Envio dos embeds do Discord em lotes de 10 | [PR #394](https://github.com/gestaogovbr/Ro-dou/pull/394) | ✅ Mergeado |
 
 ---
