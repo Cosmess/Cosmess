@@ -70,6 +70,8 @@ Vulnerabilidades que encontrei e reportei de forma privada, publicadas pelos man
 | Projeto | Aviso | Classe | Severidade |
 |---|---|---|---|
 | [AVideo](https://github.com/WWBN/AVideo) (WWBN) | [GHSA-8m42-xf4j-88h4](https://github.com/WWBN/AVideo/security/advisories/GHSA-8m42-xf4j-88h4): correção incompleta de SSRF, primeira requisição sem o DNS fixado e checagem só de endereço IPv4 | SSRF (CWE-918) | Média |
+| [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-cm4h-m47r-36w2](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-cm4h-m47r-36w2): uma chave de publicação podia tomar a conta de um admin do painel por um arquivo servido em `/assets` | XSS armazenado (CWE-79) | Média |
+| [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-v5w6-6pqm-4qcj](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-v5w6-6pqm-4qcj): uma chave limitada a branches de preview podia sobrescrever bundles de produção | Falha de autorização (CWE-639) | Média |
 
 Também reportadas de forma privada e corrigidas, com crédito do mantenedor:
 
