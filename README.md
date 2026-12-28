@@ -74,6 +74,7 @@ Vulnerabilities I found and reported privately, published by the maintainers aft
 | [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-v5w6-6pqm-4qcj](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-v5w6-6pqm-4qcj): an API key limited to preview branches could overwrite production bundles | Authorization bypass (CWE-639) | Medium |
 | [SimpleDMS](https://github.com/simpledms/simpledms) | [GHSA-6vjq-rgq5-hw7m](https://github.com/simpledms/simpledms/security/advisories/GHSA-6vjq-rgq5-hw7m): a space member could list the names and emails of organization users outside the space | Missing authorization (CWE-862) | Medium |
 | [adm-zip](https://github.com/cthackers/adm-zip) | [GHSA-qgv3-gq6p-rjv5](https://github.com/cthackers/adm-zip/security/advisories/GHSA-qgv3-gq6p-rjv5): an archive with a NUL byte in a file name could crash the Node.js process in `extractAllToAsync` | Uncaught exception (CWE-248) | High |
+| [Stormkit](https://github.com/stormkit-io/stormkit-io) | [GHSA-36qc-2q26-p27p](https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-36qc-2q26-p27p): magic link and verification emails used the raw `Host` header, so a visitor could receive the sign-in code of another user | Account takeover (CWE-640) | Medium |
 
 Also reported privately and fixed, with credit from the maintainer:
 

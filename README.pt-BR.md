@@ -74,6 +74,7 @@ Vulnerabilidades que encontrei e reportei de forma privada, publicadas pelos man
 | [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-v5w6-6pqm-4qcj](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-v5w6-6pqm-4qcj): uma chave limitada a branches de preview podia sobrescrever bundles de produção | Falha de autorização (CWE-639) | Média |
 | [SimpleDMS](https://github.com/simpledms/simpledms) | [GHSA-6vjq-rgq5-hw7m](https://github.com/simpledms/simpledms/security/advisories/GHSA-6vjq-rgq5-hw7m): um membro de um espaço podia listar nomes e e-mails de usuários da organização que estão fora dele | Falta de autorização (CWE-862) | Média |
 | [adm-zip](https://github.com/cthackers/adm-zip) | [GHSA-qgv3-gq6p-rjv5](https://github.com/cthackers/adm-zip/security/advisories/GHSA-qgv3-gq6p-rjv5): um arquivo zip com byte NUL em um nome podia derrubar o processo Node.js no `extractAllToAsync` | Exceção não tratada (CWE-248) | Alta |
+| [Stormkit](https://github.com/stormkit-io/stormkit-io) | [GHSA-36qc-2q26-p27p](https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-36qc-2q26-p27p): os e-mails de login e de verificação usavam o cabeçalho `Host` sem conferir, e um visitante podia receber o código de acesso de outro usuário | Tomada de conta (CWE-640) | Média |
 
 Também reportadas de forma privada e corrigidas, com crédito do mantenedor:
 
