@@ -73,6 +73,7 @@ Vulnerabilities I found and reported privately, published by the maintainers aft
 | [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-cm4h-m47r-36w2](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-cm4h-m47r-36w2): a publish API key could take over a dashboard admin through a file served from `/assets` | Stored XSS (CWE-79) | Medium |
 | [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-v5w6-6pqm-4qcj](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-v5w6-6pqm-4qcj): an API key limited to preview branches could overwrite production bundles | Authorization bypass (CWE-639) | Medium |
 | [SimpleDMS](https://github.com/simpledms/simpledms) | [GHSA-6vjq-rgq5-hw7m](https://github.com/simpledms/simpledms/security/advisories/GHSA-6vjq-rgq5-hw7m): a space member could list the names and emails of organization users outside the space | Missing authorization (CWE-862) | Medium |
+| [adm-zip](https://github.com/cthackers/adm-zip) | [GHSA-qgv3-gq6p-rjv5](https://github.com/cthackers/adm-zip/security/advisories/GHSA-qgv3-gq6p-rjv5): an archive with a NUL byte in a file name could crash the Node.js process in `extractAllToAsync` | Uncaught exception (CWE-248) | High |
 
 Also reported privately and fixed, with credit from the maintainer:
 
