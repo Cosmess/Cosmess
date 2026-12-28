@@ -73,6 +73,7 @@ Vulnerabilidades que encontrei e reportei de forma privada, publicadas pelos man
 | [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-cm4h-m47r-36w2](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-cm4h-m47r-36w2): uma chave de publicação podia tomar a conta de um admin do painel por um arquivo servido em `/assets` | XSS armazenado (CWE-79) | Média |
 | [xprem](https://github.com/mercuretechnologies/xprem) | [GHSA-v5w6-6pqm-4qcj](https://github.com/mercuretechnologies/xprem/security/advisories/GHSA-v5w6-6pqm-4qcj): uma chave limitada a branches de preview podia sobrescrever bundles de produção | Falha de autorização (CWE-639) | Média |
 | [SimpleDMS](https://github.com/simpledms/simpledms) | [GHSA-6vjq-rgq5-hw7m](https://github.com/simpledms/simpledms/security/advisories/GHSA-6vjq-rgq5-hw7m): um membro de um espaço podia listar nomes e e-mails de usuários da organização que estão fora dele | Falta de autorização (CWE-862) | Média |
+| [adm-zip](https://github.com/cthackers/adm-zip) | [GHSA-qgv3-gq6p-rjv5](https://github.com/cthackers/adm-zip/security/advisories/GHSA-qgv3-gq6p-rjv5): um arquivo zip com byte NUL em um nome podia derrubar o processo Node.js no `extractAllToAsync` | Exceção não tratada (CWE-248) | Alta |
 
 Também reportadas de forma privada e corrigidas, com crédito do mantenedor:
 
