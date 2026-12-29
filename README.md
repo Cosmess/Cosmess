@@ -75,6 +75,7 @@ Vulnerabilities I found and reported privately, published by the maintainers aft
 | [SimpleDMS](https://github.com/simpledms/simpledms) | [GHSA-6vjq-rgq5-hw7m](https://github.com/simpledms/simpledms/security/advisories/GHSA-6vjq-rgq5-hw7m): a space member could list the names and emails of organization users outside the space | Missing authorization (CWE-862) | Medium |
 | [adm-zip](https://github.com/cthackers/adm-zip) | [GHSA-qgv3-gq6p-rjv5](https://github.com/cthackers/adm-zip/security/advisories/GHSA-qgv3-gq6p-rjv5): an archive with a NUL byte in a file name could crash the Node.js process in `extractAllToAsync` | Uncaught exception (CWE-248) | High |
 | [Stormkit](https://github.com/stormkit-io/stormkit-io) | [GHSA-36qc-2q26-p27p](https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-36qc-2q26-p27p): magic link and verification emails used the raw `Host` header, so a visitor could receive the sign-in code of another user | Account takeover (CWE-640) | Medium |
+| [mc-router](https://github.com/itzg/mc-router) | [GHSA-3v3x-36mw-ch4r](https://github.com/itzg/mc-router/security/advisories/GHSA-3v3x-36mw-ch4r): with the Prometheus backend enabled, server and player names sent by a client became metric labels, so anyone could exhaust the memory of the router; I also contributed the fix, shipped in 1.59.0 | Resource exhaustion (CWE-770) | High |
 
 Also reported privately and fixed, with credit from the maintainer:
 
