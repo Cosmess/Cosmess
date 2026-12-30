@@ -76,6 +76,7 @@ Vulnerabilities I found and reported privately, published by the maintainers aft
 | [adm-zip](https://github.com/cthackers/adm-zip) | [GHSA-qgv3-gq6p-rjv5](https://github.com/cthackers/adm-zip/security/advisories/GHSA-qgv3-gq6p-rjv5): an archive with a NUL byte in a file name could crash the Node.js process in `extractAllToAsync` | Uncaught exception (CWE-248) | High |
 | [Stormkit](https://github.com/stormkit-io/stormkit-io) | [GHSA-36qc-2q26-p27p](https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-36qc-2q26-p27p): magic link and verification emails used the raw `Host` header, so a visitor could receive the sign-in code of another user | Account takeover (CWE-640) | Medium |
 | [mc-router](https://github.com/itzg/mc-router) | [GHSA-3v3x-36mw-ch4r](https://github.com/itzg/mc-router/security/advisories/GHSA-3v3x-36mw-ch4r): with the Prometheus backend enabled, server and player names sent by a client became metric labels, so anyone could exhaust the memory of the router; I also contributed the fix, shipped in 1.59.0 | Resource exhaustion (CWE-770) | High |
+| [LibreSign](https://github.com/LibreSign/libresign) | [GHSA-gg38-v2xg-w39r](https://github.com/LibreSign/libresign/security/advisories/GHSA-gg38-v2xg-w39r): the six-digit code sent to a signer could be tried without a limit, so someone with the signing link of another person could guess it and sign as them; an earlier fix had been announced but was not in the releases | Missing attempt limit (CWE-307) | Medium |
 
 Also reported privately and fixed, with credit from the maintainer:
 
