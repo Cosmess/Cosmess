@@ -60,6 +60,8 @@ I like giving back to the projects I use and study. When I find a bug while read
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: keep the property length separate from its padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Merged |
 | [Postgres.js](https://github.com/porsager/postgres) | Reject a `RowDescription` message with an unterminated column name with `PROTOCOL_ERROR` instead of hanging the process at 100% CPU | [PR #1416](https://github.com/porsager/postgres/pull/1416) | ✅ Merged |
 | [Ro-dou](https://github.com/gestaogovbr/Ro-dou) (Brazilian federal government) | Send Discord embeds in batches of 10 | [PR #394](https://github.com/gestaogovbr/Ro-dou/pull/394) | ✅ Merged |
+| [SmartProxy](https://github.com/salarcode/SmartProxy) | Private browsing profile: apply its own rules instead of the rules of the active profile | [PR #596](https://github.com/salarcode/SmartProxy/pull/596) | ✅ Merged |
+| [TDLib](https://github.com/tdlib/td) (Telegram) | End-to-end key import: derive the private key from the mnemonic once instead of twice (about half the time) | [PR #3856](https://github.com/tdlib/td/pull/3856) | ✅ Merged |
 
 ---
 
