@@ -60,6 +60,8 @@ Gosto de retribuir aos projetos que uso e estudo. Quando encontro um bug lendo o
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) (NSA) | FdtProperty: separa o tamanho real da propriedade do padding | [PR #10525](https://github.com/NationalSecurityAgency/ghidra/pull/10525) | ✅ Mergeado |
 | [Postgres.js](https://github.com/porsager/postgres) | Mensagem `RowDescription` com nome de coluna sem terminador passa a falhar com `PROTOCOL_ERROR` em vez de travar o processo em 100% de CPU | [PR #1416](https://github.com/porsager/postgres/pull/1416) | ✅ Mergeado |
 | [Ro-dou](https://github.com/gestaogovbr/Ro-dou) (Governo Federal) | Envio dos embeds do Discord em lotes de 10 | [PR #394](https://github.com/gestaogovbr/Ro-dou/pull/394) | ✅ Mergeado |
+| [SmartProxy](https://github.com/salarcode/SmartProxy) | Perfil de navegação privada: aplica as próprias regras em vez das regras do perfil ativo | [PR #596](https://github.com/salarcode/SmartProxy/pull/596) | ✅ Mergeado |
+| [TDLib](https://github.com/tdlib/td) (Telegram) | Importação de chave ponta a ponta: deriva a chave privada do mnemônico uma vez em vez de duas (cerca de metade do tempo) | [PR #3856](https://github.com/tdlib/td/pull/3856) | ✅ Mergeado |
 
 ---
 
