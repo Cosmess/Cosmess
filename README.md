@@ -88,6 +88,8 @@ Also reported privately and fixed, with credit from the maintainer:
 | Project | Fix | Severity |
 |---|---|---|
 | [An Otter Wiki](https://github.com/redimp/otterwiki) | [Commit 569b502](https://github.com/redimp/otterwiki/commit/569b502bbff52452003da2b56d8de957c8c7cbcc), to be included in the next release | Medium |
+| [NutriTrace](https://github.com/TraceApps/nutritrace) | [NutriTrace 1.5.1](https://github.com/TraceApps/nutritrace/releases/tag/v1.5.1): the sign-in link of the Android app was shown again to anyone who knew the address of that sign-in, so another person could get the session | High (as reported) |
+| [NutriTrace](https://github.com/TraceApps/nutritrace) | [NutriTrace 1.5.1](https://github.com/TraceApps/nutritrace/releases/tag/v1.5.1): an account could set the email address of someone else and receive the first single sign-on of that person (also reported by other researchers) | Medium (as reported) |
 
 ---
 
