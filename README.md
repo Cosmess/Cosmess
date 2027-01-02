@@ -101,7 +101,7 @@ Also reported privately and fixed, with credit from the maintainer:
 **Languages and frameworks**
 
 <p>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,python,nodejs,nestjs,ts,js,swift&perline=10" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,kotlin,spring,python,nodejs,nestjs,ts,js,swift&perline=11" />
 </p>
 
 **Databases and messaging**
