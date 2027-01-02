@@ -93,7 +93,7 @@ Também reportadas de forma privada e corrigidas, com crédito do mantenedor:
 **Linguagens e frameworks**
 
 <p>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,python,nodejs,nestjs,ts,js,swift&perline=10" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,kotlin,spring,python,nodejs,nestjs,ts,js,swift&perline=11" />
 </p>
 
 **Bancos de dados e mensageria**
